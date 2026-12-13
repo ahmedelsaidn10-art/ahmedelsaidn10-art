@@ -18,7 +18,7 @@ I am looking for a junior full-stack role or internship where I can keep buildin
 
 ## GitHub at a Glance
 
-- Five complete full-stack projects, each with a live demo and its own README
+- Six complete full-stack projects, each with a live demo and its own README
 - Back-end and front-end work end to end: a Flask API on MySQL behind a Vite and Tailwind interface
 - Main languages: Python, JavaScript, TypeScript, HTML, CSS
 
@@ -26,9 +26,9 @@ I am looking for a junior full-stack role or internship where I can keep buildin
 
 | Project | What it is | Stack | Links |
 | --- | --- | --- | --- |
-| **Tablely** | Restaurant and café discovery and booking, bilingual Arabic and English | Flask, MySQL, Vite, Tailwind CSS | [Live](https://tablely-web-psi.vercel.app) · [Code](https://github.com/ahmedelsaidn10-art/Tablely) |
-| **LearnHub** | Course platform with enrollment, lesson progress and an admin role | Flask, MySQL, Vite, Tailwind CSS | [Live](https://learn-hub-erjp.vercel.app) · [Code](https://github.com/ahmedelsaidn10-art/LearnHub) |
-| **TECHORA** | Bilingual tech storefront with product comparison and an AI shopping assistant | Flask, MySQL, Vite, Tailwind CSS | [Live](https://techora-snowy.vercel.app) · [Code](https://github.com/ahmedelsaidn10-art/TECHORA) |
+| **Tablely** | Restaurant and café discovery and booking, bilingual Arabic and English | Flask, MySQL, Vite, Tailwind CSS | [Live](https://tablely-web-psi.vercel.app) · [Code](https://github.com/ahmedelsaidn10-art/Tablely) · [Backend](https://github.com/ahmedelsaidn10-art/Tablely_Backend) |
+| **LearnHub** | Course platform with enrollment, lesson progress and an admin role | Flask, MySQL, Vite, Tailwind CSS | [Live](https://learn-hub-erjp.vercel.app) · [Code](https://github.com/ahmedelsaidn10-art/LearnHub) · [Backend](https://github.com/ahmedelsaidn10-art/LearnHub-Backend) |
+| **TECHORA** | Bilingual tech storefront with product comparison and an AI shopping assistant | Flask, MySQL, Vite, Tailwind CSS | [Live](https://techora-snowy.vercel.app) · [Code](https://github.com/ahmedelsaidn10-art/TECHORA) · [Backend](https://github.com/ahmedelsaidn10-art/TECHORA_Backend) |
 | **Skinora** | Skincare store with cart, cash-on-delivery checkout and an admin panel | Flask, MySQL, Vite, Tailwind CSS | [Live](https://skinora-2zjt.vercel.app) · [Code](https://github.com/ahmedelsaidn10-art/Skinora) |
 | **Nursery Management System** | Arabic RTL nursery system: children, classes, attendance, staff permissions and reports | Flask, MySQL, Vite, Tailwind CSS | [Live](https://nursery-management-system-ten.vercel.app) · [Code](https://github.com/ahmedelsaidn10-art/nursery-management-system) |
 | **Portfolio** | My site, with a bilingual admin CMS for every section | Next.js, Express, Prisma, PostgreSQL | [Live](https://ahmed-portfolio-alpha-dusky.vercel.app) · [Code](https://github.com/ahmedelsaidn10-art/ahmed_portfolio) |
