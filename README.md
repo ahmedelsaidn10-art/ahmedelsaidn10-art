@@ -18,9 +18,9 @@ I am looking for a junior full-stack role or internship where I can keep buildin
 
 ## GitHub at a Glance
 
-- 29 public repositories, five of them complete full-stack projects
-- 132 contributions in the last year, concentrated in the projects below
-- Most used languages: Python, JavaScript, TypeScript, HTML, CSS
+- Five complete full-stack projects, each with a live demo and its own README
+- Back-end and front-end work end to end: a Flask API on MySQL behind a Vite and Tailwind interface
+- Main languages: Python, JavaScript, TypeScript, HTML, CSS
 
 ## Featured Projects
 
